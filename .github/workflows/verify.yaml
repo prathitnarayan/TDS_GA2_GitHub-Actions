@@ -1,4 +1,4 @@
-name: Verify Deployment
+name: Student Verification
 
 on:
   push:
@@ -6,18 +6,8 @@ on:
   workflow_dispatch:
 
 jobs:
-  verify:
+  test:
     runs-on: ubuntu-latest
-    
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v3
-      
-      - name: Verify student 25ds2000019@ds.study.iitm.ac.in
-        run: |
-          echo "Verifying deployment for student 25ds2000019@ds.study.iitm.ac.in"
-          echo "Workflow executed successfully!"
-      
-      - name: Run basic tests
-        run: |
-          echo "All checks passed!"
+      - name: 25ds2000019@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
