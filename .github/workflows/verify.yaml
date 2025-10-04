@@ -1,4 +1,4 @@
- name: Verify Deployment
+name: Verify Deployment
 
 on:
   push:
